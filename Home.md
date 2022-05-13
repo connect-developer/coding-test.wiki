@@ -4,7 +4,7 @@
 
 ### 1. Design and refactor for APIs in the future.
 
-The developer of this project, read the "APIs in the future" section in the [README](https://github.com/connect-developer/coding-test/blob/main/README.md) is going to copy and paste the CRUD functions for the admins in JobController and implement them for the company users. It is a typical **Fat Controller**. Please design and refactor it and prevent it.
+We already have CRUD functions for the admins in JobController that one developer has created. And now another developer try to create new CRUD functions of CompanyController specified in "[APIs in the future](https://github.com/connect-developer/coding-test#apis-in-the-future)". He tries to implement company CRUD functions by copying the existing JobController. As you can tell that JobController is a typical Fat Controller. So your job is to design and refactor this existing JobController to prevent other fat controllers are created.
 
 ### 2. After refactoring, test the program.
 
